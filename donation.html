@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NamasteMC — Premium Minecraft Server</title>
+  <meta name="description" content="A modern animated Minecraft SMP server website for NamasteMC." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="site-bg" aria-hidden="true">
+    
+    
+    
+    
+    <div class="voxel-grid"></div>
+  </div>
+
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <nav class="navbar" id="navbar">
+    <a class="brand nav-link" href="index.html" data-page="home" aria-label="NamasteMC home">
+      <img src="assets/namaste-logo-clean.png" alt="NamasteMC" />
+    </a>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link" data-page="home">Home</a>
+      <a href="rules.html" class="nav-link" data-page="rules">Rules</a>
+      <a href="staff.html" class="nav-link" data-page="staff">Staff</a>
+      <a href="vote.html" class="nav-link" data-page="vote">Vote</a>
+      <a href="store.html" class="nav-link" data-page="store">Store</a>
+      <a href="donation.html" class="nav-link active" data-page="donation">Donation</a>
+      <a href="support.html" class="nav-link" data-page="support">Support</a>
+    </div>
+    <div class="nav-actions" style="display:flex; align-items:center;">
+      
+      <button class="nav-cta login-toggle" id="loginToggle" type="button">Login</button>
+    </div>
+  </nav>
+
+  <main id="app">
+    <!-- HOME -->
+    <section class="page active" id="donation" data-page-panel="donation">
+      <div class="page-hero compact donation-hero">
+        <span class="eyebrow gold">Support NamasteMC</span>
+        <h1 class="minecraft-title">Donation</h1>
+        <p>Donate to help NamasteMC run forever — hosting, updates, events, development, and better gameplay for everyone.</p>
+      </div>
+      <section class="content-section donation-showcase">
+        <div class="donation-info-card reveal">
+          <span class="eyebrow gold">Keep the Server Alive</span>
+          <h2>Keep the Server Alive</h2>
+          <p>If you enjoy playing on NAMASTE MC and would like to help keep the server running forever, consider supporting the server through donations.</p>
+          <p>Every contribution helps cover hosting costs, improve performance, develop new features, and keep the community growing.</p>
+          <div class="donation-benefits">
+            <span>Covers monthly server costs</span>
+            <span>Improves server performance</span>
+            <span>Funds new feature development</span>
+            <span>Grows the community</span>
+          </div>
+        </div>
+        <div class="donation-qr-card reveal delay-1">
+          <h2> Scan to Donate</h2>
+          <img class="donation-qr" src="assets/esewa-qr.png" alt="Donation eSewa QR">
+          <strong>ESEWA ACCEPTED. UPI IS ALSO ACCEPTED, OR MAKE A DISCORD TICKET FOR PAYMENT HELP.</strong>
+          <div class="donation-tags"><span>eSewa</span><span>UPI</span><span>Ticket</span></div>
+        </div>
+        <div class="donation-method-card reveal delay-2">
+          <h2> eSewa / UPI / Ticket</h2>
+          <p>Donate using the QR code, pay through UPI if needed, or create a Discord ticket for payment help.</p>
+          <div class="method-stats"><div><b>eSewa</b><small>Primary Method</small></div><div><b>UPI</b><small>Also Accepted</small></div><div><b>100%</b><small>Server Support</small></div></div>
+          <p class="claim-note">Donations are non-refundable and are voluntary contributions to server maintenance.</p>
+        </div>
+
+
+        
+        
+        <div class="glass-card join-staff-card reveal delay-2" style="cursor:pointer; margin-top: 24px; padding: 24px; text-align: center; grid-column: 1 / -1;" id="openDonationBtn">
+          <div class="question-mark" style="margin: 0 auto 14px;">💖</div>
+          <h3>Donate Now</h3>
+          <p>Click here to open the donation form</p>
+        </div>
+
+        <div class="staff-application-panel reveal" id="donationPanel" aria-hidden="true" style="grid-column: 1 / -1; display: none;">
+          <div class="application-head">
+            <div>
+              <span class="eyebrow gold">Support</span>
+              <h2>Donation Form</h2>
+              <p>Thank you for supporting NamasteMC!</p>
+            </div>
+            <button class="close-panel" id="closeDonationBtn" aria-label="Close donation form">×</button>
+          </div>
+          <div class="application-note" style="border-color: rgba(245, 158, 11, 0.4); background: rgba(245, 158, 11, 0.1);">
+            <strong style="color: #facc15;">Note:</strong> If you want a rank in Discord, please make a ticket to claim it after donating.
+          </div>
+          <form class="donation-form" id="donationForm">
+            <label>Name<input type="text" placeholder="Your name or Minecraft username" required></label>
+            <label>Amount<input type="number" min="1" placeholder="Donation amount in Rs." required></label>
+            <label>Screenshot of Payment<input type="file" accept="image/*"></label>
+            <button class="glow-btn primary" type="submit" style="margin-top: 16px;">Submit Donation</button>
+            <p class="form-result" id="donationResult"></p>
+          </form>
+        </div>
+
+      </section>
+  </main>
+
+  <footer class="site-footer reveal">
+    <div class="footer-main">
+      <div class="footer-col">
+        <img src="assets/namaste-logo-clean.png" alt="NamasteMC Logo" style="width: 160px; margin-bottom: 12px; filter: drop-shadow(0 4px 10px rgba(0,0,0,0.4));">
+        <p>The ultimate no-claim survival experience. Build your legacy, raid the competition, and survive the wild.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Server</h4>
+        <p><a href="javascript:void(0)" id="copyFooterIp">play.namaste.fun</a></p>
+        <p>Java + Bedrock</p>
+      </div>
+      <div class="footer-col">
+        <h4>Community</h4>
+        <p><a href="https://discord.gg/AdCEfFkCKe" target="_blank" rel="noreferrer">Discord</a></p>
+        <p><a href="https://www.instagram.com/namaste_mc11?utm_source=qr&igsh=MTd1cWZrcjB2bzdrZw==" target="_blank" rel="noreferrer">Instagram</a></p>
+        <p>Vote &bull; Store &bull; Support</p>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>Copyright © NAMASTE MC 2026. All Rights Reserved.</p>
+      <p>We are not affiliated with Mojang AB.</p>
+      <p>Made by MR.SINGH</p>
+    </div>
+  </footer>
+
+  <div class="login-modal" id="loginModal" aria-hidden="true">
+    <div class="login-box">
+      <button class="close-panel" id="closeLogin" aria-label="Close login">×</button>
+      <span class="eyebrow green">Player Access</span>
+      <h2>Player Login</h2>
+      <p>Save your player name for store claims, donation requests, and support tickets.</p>
+      <label>Minecraft Username<input type="text" id="loginName" placeholder="Your username"></label>
+      <div class="login-actions">
+        <button class="glow-btn primary" id="saveLogin" type="button">Login</button>
+        <button class="ghost-btn" id="logoutBtn" type="button">Logout</button>
+      </div>
+      <p class="form-result" id="loginResult"></p>
+    </div>
+  </div>
+  <div class="toast" id="toast">Copied server IP!</div>
+  <script src="script.js"></script>
+</body>
+</html>

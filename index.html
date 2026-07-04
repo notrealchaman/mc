@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NamasteMC — Premium Minecraft Server</title>
+  <meta name="description" content="A modern animated Minecraft SMP server website for NamasteMC." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="site-bg" aria-hidden="true">
+    
+    
+    
+    
+    <div class="voxel-grid"></div>
+  </div>
+
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <nav class="navbar" id="navbar">
+    <a class="brand nav-link" href="index.html" data-page="home" aria-label="NamasteMC home">
+      <img src="assets/namaste-logo-clean.png" alt="NamasteMC" />
+    </a>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link active" data-page="home">Home</a>
+      <a href="rules.html" class="nav-link" data-page="rules">Rules</a>
+      <a href="staff.html" class="nav-link" data-page="staff">Staff</a>
+      <a href="vote.html" class="nav-link" data-page="vote">Vote</a>
+      <a href="store.html" class="nav-link" data-page="store">Store</a>
+      <a href="donation.html" class="nav-link" data-page="donation">Donation</a>
+      <a href="support.html" class="nav-link" data-page="support">Support</a>
+    </div>
+    <div class="nav-actions" style="display:flex; align-items:center;">
+      
+      <button class="nav-cta login-toggle" id="loginToggle" type="button">Login</button>
+    </div>
+  </nav>
+
+  <main id="app">
+    <!-- HOME -->
+    <section class="page active" id="home" data-page-panel="home">
+      <header class="hero" id="join">
+        <div class="hero-side hero-left reveal join-panel-pro">
+          <span class="eyebrow"><span class="pulse-dot"></span> Server Online</span>
+          <h3>Join NAMASTE MC</h3>
+          <p class="muted">Copy the server IP and start your no-claim survival journey.</p>
+          <div class="copy-box pro-copy-box">
+            <code id="serverIp">play.namaste.fun</code>
+            <button class="glow-btn small" id="copyIp">Copy IP</button>
+          </div>
+        </div>
+
+        <div class="hero-center reveal delay-1">
+          <img class="hero-logo" src="assets/namaste-logo-clean.png" alt="NamasteMC logo" />
+          <h1 class="minecraft-title">NamasteMC</h1>
+          <p class="hero-subtitle">A clean Minecraft survival community with ranks, crates, boosters, economy, and smooth gameplay.</p>
+          <div class="hero-actions">
+            <a class="glow-btn primary" href="https://discord.gg/AdCEfFkCKe" target="_blank" rel="noreferrer">Join Us</a>
+          </div>
+          <div class="quick-stats clean-stats" aria-label="Server highlights">
+            <span><b>1.20+</b> Version</span>
+            <span><b>No Claim</b> Survival</span>
+            <span><b>24/7</b> Online</span>
+          </div>
+        </div>
+
+        <div class="hero-side hero-right reveal delay-2 social-panel-pro">
+          <span class="eyebrow purple">Community</span>
+          <h3>Connect With Us</h3>
+          <p class="muted">Join Discord for support and events. Follow Instagram for updates.</p>
+          <div class="social-actions">
+            <a class="social-btn discord-social" href="https://discord.gg/AdCEfFkCKe" target="_blank" rel="noreferrer"><img src="assets/discord-icon.png" alt="Discord"> Discord</a>
+            <a class="social-btn insta-social" href="https://www.instagram.com/namaste_mc11?utm_source=qr&igsh=MTd1cWZrcjB2bzdrZw==" target="_blank" rel="noreferrer"><img src="assets/instagram-icon.png" alt="Instagram"> Instagram</a>
+          </div>
+        </div>
+
+        <a class="scroll-indicator" href="#description" aria-label="Scroll down"><span></span></a>
+      </header>
+
+      <section class="content-section" id="description">
+        <div class="section-heading reveal">
+          <span class="eyebrow green">Why NamasteMC?</span>
+          <h2>Premium survival with no land claim</h2>
+          <p>A true survival experience: build smart, protect your base, raid carefully, earn money, and fight to stay on top.</p>
+        </div>
+        <div class="card-grid three survival-image-grid">
+          <article class="glass-card reveal survival-image-card"><img class="feature-img" src="assets/grass-block.webp" alt="Minecraft grass block"><h3>No land claim survival</h3><p>No claim safety net. Hide bases, protect loot, team up, and survive with real SMP risk.</p></article>
+          <article class="glass-card reveal delay-1 survival-image-card"><img class="feature-img" src="assets/minecraft-axe.webp" alt="Minecraft axe"><h3>Build, raid, rebuild</h3><p>Make a base, raid someone else, and if you get raided, make a better base and come back stronger.</p></article>
+          <article class="glass-card reveal delay-2 survival-image-card"><img class="feature-img" src="assets/pig-icon.png" alt="Minecraft pig"><h3>Earn money, stay top</h3><p>Farm, trade, grind, sell items, grow rich, and compete for the top economy position.</p></article>
+        </div>
+        <div class="announcement reveal">
+          <span class="spark">✦</span>
+          <div><strong>NamasteMC Store is live</strong><p>Ranks, keys, coins, and boosters are available. Events are hosted in Discord — join DC to play and participate.</p></div>
+          <a href="https://discord.gg/AdCEfFkCKe" target="_blank" rel="noreferrer">Join Discord</a>
+        </div>
+      </section>
+  </main>
+
+  <footer class="site-footer reveal">
+    <div class="footer-main">
+      <div class="footer-col">
+        <img src="assets/namaste-logo-clean.png" alt="NamasteMC Logo" style="width: 160px; margin-bottom: 12px; filter: drop-shadow(0 4px 10px rgba(0,0,0,0.4));">
+        <p>The ultimate no-claim survival experience. Build your legacy, raid the competition, and survive the wild.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Server</h4>
+        <p><a href="javascript:void(0)" id="copyFooterIp">play.namaste.fun</a></p>
+        <p>Java + Bedrock</p>
+      </div>
+      <div class="footer-col">
+        <h4>Community</h4>
+        <p><a href="https://discord.gg/AdCEfFkCKe" target="_blank" rel="noreferrer">Discord</a></p>
+        <p><a href="https://www.instagram.com/namaste_mc11?utm_source=qr&igsh=MTd1cWZrcjB2bzdrZw==" target="_blank" rel="noreferrer">Instagram</a></p>
+        <p>Vote &bull; Store &bull; Support</p>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>Copyright © NAMASTE MC 2026. All Rights Reserved.</p>
+      <p>We are not affiliated with Mojang AB.</p>
+      <p>Made by MR.SINGH</p>
+    </div>
+  </footer>
+
+  <div class="login-modal" id="loginModal" aria-hidden="true">
+    <div class="login-box">
+      <button class="close-panel" id="closeLogin" aria-label="Close login">×</button>
+      <span class="eyebrow green">Player Access</span>
+      <h2>Player Login</h2>
+      <p>Save your player name for store claims, donation requests, and support tickets.</p>
+      <label>Minecraft Username<input type="text" id="loginName" placeholder="Your username"></label>
+      <div class="login-actions">
+        <button class="glow-btn primary" id="saveLogin" type="button">Login</button>
+        <button class="ghost-btn" id="logoutBtn" type="button">Logout</button>
+      </div>
+      <p class="form-result" id="loginResult"></p>
+    </div>
+  </div>
+  <div class="toast" id="toast">Copied server IP!</div>
+  <script src="script.js"></script>
+</body>
+</html>

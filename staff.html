@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NamasteMC — Premium Minecraft Server</title>
+  <meta name="description" content="A modern animated Minecraft SMP server website for NamasteMC." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="site-bg" aria-hidden="true">
+    
+    
+    
+    
+    <div class="voxel-grid"></div>
+  </div>
+
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <nav class="navbar" id="navbar">
+    <a class="brand nav-link" href="index.html" data-page="home" aria-label="NamasteMC home">
+      <img src="assets/namaste-logo-clean.png" alt="NamasteMC" />
+    </a>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link" data-page="home">Home</a>
+      <a href="rules.html" class="nav-link" data-page="rules">Rules</a>
+      <a href="staff.html" class="nav-link active" data-page="staff">Staff</a>
+      <a href="vote.html" class="nav-link" data-page="vote">Vote</a>
+      <a href="store.html" class="nav-link" data-page="store">Store</a>
+      <a href="donation.html" class="nav-link" data-page="donation">Donation</a>
+      <a href="support.html" class="nav-link" data-page="support">Support</a>
+    </div>
+    <div class="nav-actions" style="display:flex; align-items:center;">
+      
+      <button class="nav-cta login-toggle" id="loginToggle" type="button">Login</button>
+    </div>
+  </nav>
+
+  <main id="app">
+    <!-- HOME -->
+    <section class="page active" id="staff" data-page-panel="staff">
+      <div class="page-hero compact staff-hero-clean">
+        <span class="eyebrow purple">NamasteMC Team</span>
+        <h1 class="minecraft-title">Staff</h1>
+        <p>Meet the people building, protecting, and improving the NamasteMC community.</p>
+      </div>
+      <section class="content-section staff-section-pro">
+        <div class="staff-grid pro-staff-grid">
+          <article class="staff-card pro-staff-card reveal founder">
+            <img class="staff-photo" src="assets/staff/lovemc.jpg" alt="Lovemc avatar" />
+            <span class="role-pill founder-pill">Founder</span>
+            <h3>lovemc</h3>
+            <p>Vision, community direction, and long-term server planning.</p>
+          </article>
+          <article class="staff-card pro-staff-card reveal delay-1 owner">
+            <img class="staff-photo" src="assets/staff/yadav-playzz.png" alt="Yadav Playzz avatar" />
+            <span class="role-pill owner-pill">Owner</span>
+            <h3>yadav playzz</h3>
+            <p>Server leadership, management decisions, and player experience.</p>
+          </article>
+          <article class="staff-card pro-staff-card reveal delay-2 coowner">
+            <img class="staff-photo" src="assets/staff/mr-singh.jpg" alt="Mr.Singh avatar" />
+            <span class="role-pill coowner-pill">Co-Owner</span>
+            <h3>mr.singh</h3>
+            <p>Operations, staff coordination, and community support.</p>
+          </article>
+          <article class="staff-card pro-staff-card reveal delay-3 admin">
+            <img class="staff-photo" src="assets/staff/nuketazor.webp" alt="Nuketazor avatar" />
+            <span class="role-pill admin-pill">Admin</span>
+            <h3>nuketazor</h3>
+            <p>Moderation, tickets, player reports, and server safety.</p>
+          </article>
+          <article class="staff-card pro-staff-card reveal headmgmt">
+            <img class="staff-photo" src="assets/staff/babaljames.png" alt="Babaljames avatar" />
+            <span class="role-pill head-pill">Head Management</span>
+            <h3>babaljames</h3>
+            <p>Team organization, staff quality, and community workflow.</p>
+          </article>
+          <article class="staff-card pro-staff-card reveal delay-1 dev">
+            <img class="staff-photo" src="assets/staff/ritik-dev.jpg" alt="Ritik developer avatar" />
+            <span class="role-pill dev-pill">Developer</span>
+            <h3>ritik</h3>
+            <p>Website, server systems, performance, and technical updates.</p>
+          </article>
+          <article class="staff-card pro-staff-card join-staff-card reveal delay-2">
+            <div class="question-mark">?</div>
+            <span class="role-pill apply-pill">Open Position</span>
+            <h3>Join our staff team</h3>
+            <p>Think you can help NamasteMC grow? Apply with honesty and professionalism.</p>
+            <button class="glow-btn small" id="openStaffApplication">Join Staff</button>
+          </article>
+        </div>
+
+        <div class="staff-application-panel reveal" id="staffApplicationPanel" aria-hidden="true">
+          <div class="application-head">
+            <div>
+              <span class="eyebrow green">Application</span>
+              <h2>Staff Application</h2>
+              <p>Fill this form seriously. Fake, joke, low-effort, or AI-generated applications will be rejected.</p>
+            </div>
+            <button class="close-panel" id="closeStaffApplication" aria-label="Close staff application">×</button>
+          </div>
+
+          <div class="application-note">
+            <strong>Note:</strong> Any fun/joke application or AI use will be rejected. You must be <b>17+</b>. Required languages: <b>English, Hindi, and Nepali</b>. Main language for staff work: <b>English</b>.
+          </div>
+
+          <form class="staff-apply-form" id="staffApplyForm">
+            <label>Minecraft Username<input type="text" placeholder="Your in-game name" required></label>
+            <label>Discord Username<input type="text" placeholder="example#0000 or @username" required></label>
+            <label>Age<input type="number" min="17" placeholder="17+ only" required></label>
+            <label>Languages<select required><option>English, Hindi, Nepali</option><option>Mainly English + Hindi</option><option>Mainly English + Nepali</option></select></label>
+            <label>Why do you want to join staff?<textarea placeholder="Write a real answer in your own words..." required></textarea></label>
+            <label>Past experience<textarea placeholder="Tell us about moderation, support, or Minecraft server experience..." required></textarea></label>
+            <button class="glow-btn primary" type="submit">Submit Application</button>
+            <p class="form-result" id="staffApplyResult"></p>
+          </form>
+        </div>
+      </section>
+  </main>
+
+  <footer class="site-footer reveal">
+    <div class="footer-main">
+      <div class="footer-col">
+        <img src="assets/namaste-logo-clean.png" alt="NamasteMC Logo" style="width: 160px; margin-bottom: 12px; filter: drop-shadow(0 4px 10px rgba(0,0,0,0.4));">
+        <p>The ultimate no-claim survival experience. Build your legacy, raid the competition, and survive the wild.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Server</h4>
+        <p><a href="javascript:void(0)" id="copyFooterIp">play.namaste.fun</a></p>
+        <p>Java + Bedrock</p>
+      </div>
+      <div class="footer-col">
+        <h4>Community</h4>
+        <p><a href="https://discord.gg/AdCEfFkCKe" target="_blank" rel="noreferrer">Discord</a></p>
+        <p><a href="https://www.instagram.com/namaste_mc11?utm_source=qr&igsh=MTd1cWZrcjB2bzdrZw==" target="_blank" rel="noreferrer">Instagram</a></p>
+        <p>Vote &bull; Store &bull; Support</p>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>Copyright © NAMASTE MC 2026. All Rights Reserved.</p>
+      <p>We are not affiliated with Mojang AB.</p>
+      <p>Made by MR.SINGH</p>
+    </div>
+  </footer>
+
+  <div class="login-modal" id="loginModal" aria-hidden="true">
+    <div class="login-box">
+      <button class="close-panel" id="closeLogin" aria-label="Close login">×</button>
+      <span class="eyebrow green">Player Access</span>
+      <h2>Player Login</h2>
+      <p>Save your player name for store claims, donation requests, and support tickets.</p>
+      <label>Minecraft Username<input type="text" id="loginName" placeholder="Your username"></label>
+      <div class="login-actions">
+        <button class="glow-btn primary" id="saveLogin" type="button">Login</button>
+        <button class="ghost-btn" id="logoutBtn" type="button">Logout</button>
+      </div>
+      <p class="form-result" id="loginResult"></p>
+    </div>
+  </div>
+  <div class="toast" id="toast">Copied server IP!</div>
+  <script src="script.js"></script>
+</body>
+</html>

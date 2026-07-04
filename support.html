@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NamasteMC — Premium Minecraft Server</title>
+  <meta name="description" content="A modern animated Minecraft SMP server website for NamasteMC." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="site-bg" aria-hidden="true">
+    
+    
+    
+    
+    <div class="voxel-grid"></div>
+  </div>
+
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <nav class="navbar" id="navbar">
+    <a class="brand nav-link" href="index.html" data-page="home" aria-label="NamasteMC home">
+      <img src="assets/namaste-logo-clean.png" alt="NamasteMC" />
+    </a>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link" data-page="home">Home</a>
+      <a href="rules.html" class="nav-link" data-page="rules">Rules</a>
+      <a href="staff.html" class="nav-link" data-page="staff">Staff</a>
+      <a href="vote.html" class="nav-link" data-page="vote">Vote</a>
+      <a href="store.html" class="nav-link" data-page="store">Store</a>
+      <a href="donation.html" class="nav-link" data-page="donation">Donation</a>
+      <a href="support.html" class="nav-link active" data-page="support">Support</a>
+    </div>
+    <div class="nav-actions" style="display:flex; align-items:center;">
+      
+      <button class="nav-cta login-toggle" id="loginToggle" type="button">Login</button>
+    </div>
+  </nav>
+
+  <main id="app">
+    <!-- HOME -->
+    <section class="page active" id="support" data-page-panel="support">
+      <div class="page-hero compact support-hero-pro">
+        <span class="eyebrow purple">Support Center</span>
+        <h1 class="minecraft-title">Support</h1>
+        <p>Choose the correct ticket category so the NAMASTE MC team can help you faster.</p>
+      </div>
+      <section class="content-section support-pro-section">
+        <div class="support-category-grid">
+          <article class="support-category-card reveal">
+            <span class="support-label">General</span>
+            <h3>General Support</h3>
+            <p>Need help joining, understanding features, or getting started on NAMASTE MC? Open a general support ticket.</p>
+            <a class="glow-btn small" href="https://discord.gg/AdCEfFkCKe" target="_blank" rel="noreferrer">Open Ticket</a>
+          </article>
+          <article class="support-category-card reveal delay-1">
+            <span class="support-label">Partners</span>
+            <h3>Partnership Support</h3>
+            <p>For creators, communities, sponsors, and collaboration requests with NAMASTE MC.</p>
+            <a class="glow-btn small" href="https://discord.gg/AdCEfFkCKe" target="_blank" rel="noreferrer">Contact Team</a>
+          </article>
+          <article class="support-category-card reveal delay-2">
+            <span class="support-label">Reports</span>
+            <h3>Player-Report Support</h3>
+            <p>Report hackers, rule breakers, toxic behavior, scams, or suspicious activity with proof.</p>
+            <a class="glow-btn small" href="https://discord.gg/AdCEfFkCKe" target="_blank" rel="noreferrer">Report Player</a>
+          </article>
+          <article class="support-category-card reveal delay-3">
+            <span class="support-label">Webshop</span>
+            <h3>Webshop Support</h3>
+            <p>Questions about ranks, crate keys, coins, bundles, payments, or missing purchases.</p>
+            <a class="glow-btn small" href="https://discord.gg/AdCEfFkCKe" target="_blank" rel="noreferrer">Payment Help</a>
+          </article>
+        </div>
+        <div class="support-ticket-panel reveal">
+          <div>
+            <span class="eyebrow green">Discord Required</span>
+            <h2>Need direct help?</h2>
+            <p>Join Discord and create a ticket with your Minecraft username, proof/screenshots if needed, and a clear explanation.</p>
+          </div>
+          <a class="discord-btn large" href="https://discord.gg/AdCEfFkCKe" target="_blank" rel="noreferrer">Join NAMASTE MC Discord</a>
+        </div>
+      </section>
+  </main>
+
+  <footer class="site-footer reveal">
+    <div class="footer-main">
+      <div class="footer-col">
+        <img src="assets/namaste-logo-clean.png" alt="NamasteMC Logo" style="width: 160px; margin-bottom: 12px; filter: drop-shadow(0 4px 10px rgba(0,0,0,0.4));">
+        <p>The ultimate no-claim survival experience. Build your legacy, raid the competition, and survive the wild.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Server</h4>
+        <p><a href="javascript:void(0)" id="copyFooterIp">play.namaste.fun</a></p>
+        <p>Java + Bedrock</p>
+      </div>
+      <div class="footer-col">
+        <h4>Community</h4>
+        <p><a href="https://discord.gg/AdCEfFkCKe" target="_blank" rel="noreferrer">Discord</a></p>
+        <p><a href="https://www.instagram.com/namaste_mc11?utm_source=qr&igsh=MTd1cWZrcjB2bzdrZw==" target="_blank" rel="noreferrer">Instagram</a></p>
+        <p>Vote &bull; Store &bull; Support</p>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>Copyright © NAMASTE MC 2026. All Rights Reserved.</p>
+      <p>We are not affiliated with Mojang AB.</p>
+      <p>Made by MR.SINGH</p>
+    </div>
+  </footer>
+
+  <div class="login-modal" id="loginModal" aria-hidden="true">
+    <div class="login-box">
+      <button class="close-panel" id="closeLogin" aria-label="Close login">×</button>
+      <span class="eyebrow green">Player Access</span>
+      <h2>Player Login</h2>
+      <p>Save your player name for store claims, donation requests, and support tickets.</p>
+      <label>Minecraft Username<input type="text" id="loginName" placeholder="Your username"></label>
+      <div class="login-actions">
+        <button class="glow-btn primary" id="saveLogin" type="button">Login</button>
+        <button class="ghost-btn" id="logoutBtn" type="button">Logout</button>
+      </div>
+      <p class="form-result" id="loginResult"></p>
+    </div>
+  </div>
+  <div class="toast" id="toast">Copied server IP!</div>
+  <script src="script.js"></script>
+</body>
+</html>
